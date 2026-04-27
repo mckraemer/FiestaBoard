@@ -6,6 +6,7 @@ import { DebugSettings } from "@/components/settings/debug-settings";
 import { SystemUpdate } from "@/components/settings/system-update";
 import { MqttSettingsCard } from "@/components/settings/mqtt-settings";
 import { LocationSettingsCard } from "@/components/settings/location-settings";
+import { BackupSettings } from "@/components/settings/backup-settings";
 import { GeneralSettings } from "@/components/general-settings";
 import { useWizard } from "@/components/wizard-provider";
 import { Button } from "@/components/ui/button";
@@ -49,6 +50,10 @@ export default function SettingsPage() {
 
         <div className="animate-card-fade-in overflow-hidden" style={{ animationDelay: "480ms" }}>
           <DebugSettings />
+        </div>
+
+        <div className="animate-card-fade-in" style={{ animationDelay: "510ms" }}>
+          <BackupSettings />
         </div>
 
         <Card className="animate-card-fade-in" style={{ animationDelay: "540ms" }}>
